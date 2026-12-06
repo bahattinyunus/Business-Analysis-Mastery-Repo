@@ -128,3 +128,7 @@ Projeler, iş birlikleri ve teknolojik tartışmalar için aşağıdaki kanallar
 
 ---
 *Created by Bahattin Yunus | Powered by Metal Collar Vision*
+
+<p align="center">
+  <sub>Design by <strong>Arat Dynamics</strong></sub>
+</p>
