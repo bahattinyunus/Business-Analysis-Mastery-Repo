@@ -37,7 +37,7 @@ Burada "ezber" yoktur, "içselleştirme" vardır. Metodolojimiz üç aşamalı b
 
 Bu repo, sizi rastgele bilgilerle değil, **IIBA® (International Institute of Business Analysis)** standartlarıyla donatır. Hedefimiz sadece öğrenmeniz değil, yetkinliğinizi küresel arenada tescilleyen sertifikaları (ECBA™, CCBA®, CBAP®) kazanmanızdır.
 
-### �️ Rütbe ve Yetkinlik Tablosu (Hangisi Senin İçin?)
+### •️ Rütbe ve Yetkinlik Tablosu (Hangisi Senin İçin?)
 
 | Sertifika | Seviye | Hedef Kitle | Deneyim Şartı | Sınav Odağı |
 | :--- | :--- | :--- | :--- | :--- |
